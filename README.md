@@ -1,7 +1,7 @@
 # MVP — Sistema de Apoio à Decisão para Triagem de Estresse Estudantil
 
 **Aluno:** Pedro Augusto Augusto de Menezes Filho - Matrícula 180114425
-**Disciplina:** Machine Learning & Deep Learning  
+**Disciplina:** SSD
 **Professor:** Prof. Dr. André Luiz Marques Serrano  
 **Universidade de Brasília — UnB**  
 
